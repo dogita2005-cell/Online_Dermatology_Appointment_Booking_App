@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "181223655043",
+    "project_id": "dacn1-a427d",
+    "storage_bucket": "dacn1-a427d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181223655043:android:1fc3666db0a89c85cbfdb6",
+        "android_client_info": {
+          "package_name": "com.example.dacn1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "181223655043-8uno86qlpkpopc739saitv4gip5s829p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dacn1",
+            "certificate_hash": "fbe5843009adbec07e4fa85fb94208c9008cadec"
+          }
+        },
+        {
+          "client_id": "181223655043-27ld849n6oivn2qg99g103b3080kk9ob.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOeSXafK7k6ElvOo79AM1cvA5RktqAgDI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "181223655043-27ld849n6oivn2qg99g103b3080kk9ob.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
